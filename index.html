@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Pizzeria</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <header>
+    <img src="https://cdn-icons-png.freepik.com/512/2094/2094661.png" alt="Logo" class="logo">
+    <button class="hamburger" type="button" onclick="toggleMenu()">☰</button>
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Our Profile</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">COntact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="page-container">
+  <section class="user-welcome" id="home">
+   <h2 id="welcome-text">Hi, care to introduce yourself?</h2>
+    <p>Welcome to our Pizzeria! We are thrilled to have you here. Please take a moment to explore our profile and portfolio.</p>
+    <img src="https://hips.hearstapps.com/hmg-prod/images/classic-cheese-pizza-recipe-2-64429a0cb408b.jpg" alt="Pizza" class="user">    
+    </section>
+<section class="profile" id="profile">
+    <h2>Our Profile</h2>
+    <p>We are a group of pizza enthusiasts who love to share our passion for delicious pizzas with everyone. Our team is dedicated to bringing you the best pizza experience possible.</p>
+    <div class="location">
+        <div class="hq-img">
+            <img src="https://deih43ym53wif.cloudfront.net/monas-jakarta-indonesia-shutterstock_1587634501.jpg_a921243fb7.jpg" alt="jakarta" class="circle-img">
+            <p>Jakarta</p>
+        </div>
+        <div class="hq-img">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Yogyakarta_Indonesia_Tugu-Yogyakarta-02.jpg" alt="yogjakarta" class="circle-img">
+            <p>DI Yogyakarta</p>
+        </div>
+        <div class="hq-img">
+            <img src="https://ikbis.ac.id/wp-content/uploads/2021/03/Anda-di-Surabaya-Inilah-Pentingnya-Menggunakan-Konsultan-Pajak-Surabaya.jpg" alt="surabaya" class="circle-img">
+            <p>Surabaya</p>
+        </div>
+    </div>
+</section>
+<section class="portfolio" id="portfolio">
+  <h2>Portfolio</h2>
+  <h3>Our Best Pizzas</h3>
+      <p>Check out our delicious pizzas that are loved by many!</p>
+  <div class="portfolio-items">
+    <div class="item">
+      <img src="https://grandecheese.com/wp-content/uploads/2025/02/Margherita-Pizza-deck-oven.jpg.webp" alt="Pizza Margherita" class="portfolio-img">
+      <p>Pizza Margherita</p>
+    </div>
+    <div class="item">
+      <img src="https://metropizzachicken.ca/wp-content/uploads/2019/05/main-pizza-slide.jpg" alt="Pepperoni Pizza" class="portfolio-img">
+      <p>Pepperoni Pizza</p>
+    </div>
+    <div class="item">
+      <img src="https://dudethatcookz.com/wp-content/uploads/2024/09/classic_veggie_pizza_2.jpg" alt="Veggie Pizza" class="portfolio-img">
+      <p>Veggie Pizza</p>
+    </div>
+  </div>
+  </section>
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>We would love to hear from you! Please fill out the form below to send us a message.</p>
+  <div class="msg-section">
+    <form id="contact-form">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="date_of_birth">Date of Birth:</label>
+      <input type="date" id="date_of_birth" name="date_of_birth" required />
+
+      <label for="gender">Gender:</label>
+      <div class="gender-group">
+        <label><input type="radio" id="gender_male" name="gender" value="male" required /> Male</label>
+        <label><input type="radio" id="gender_female" name="gender" value="female" /> Female</label>
+      </div>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="msg-output">
+      <!-- JS will show message here -->
+    </div>
+  </div>
+</section>
+</div>
+  <footer class="text-center">
+    <p>&copy; 2025 Created by Marissa Olivia W</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
